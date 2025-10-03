@@ -10,6 +10,22 @@ public class MaxMinusMin {
      * @return the max value of nums minus the min value of nums.
      */
     public int difference(List<Integer> nums){
-        return 0;
+        Integer lowest_value = Integer.MAX_VALUE;
+        Integer highest_value = Integer.MIN_VALUE;
+
+        for(int i : nums)
+        {
+            if(i < lowest_value)
+            {
+                lowest_value = i;
+            }
+
+            if(i > highest_value)
+            {
+                highest_value = i;
+            }
+        }
+
+        return (highest_value - lowest_value);
     }
 }
